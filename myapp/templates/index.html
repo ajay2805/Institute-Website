@@ -1,0 +1,72 @@
+
+{% extends 'layout.html'%}
+  <!-- Latest compiled and minified CSS -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@3.3.7/dist/css/bootstrap.min.css" 
+  integrity="sha384-BVYiiSIFeK1dGmJRAkycuHAHRg32OmUcww7on3RYdg4Va+PmSTsz/K68vbdEjh4u" crossorigin="anonymous">
+  
+  <!-- Optional theme -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@3.3.7/dist/css/bootstrap-theme.min.css"
+   integrity="sha384-rHyoN1iRsVXV4nD0JutlnGaslCJuC7uwjduW9SVrLvRYooPp2bWYgmgJQIXwl/Sp" crossorigin="anonymous">
+  <!-- Latest compiled and minified JavaScript -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@3.3.7/dist/js/bootstrap.min.js" 
+  integrity="sha384-Tc5IQib027qvyjSMfHjOMaLkfuWVxZxUPnCJA7l2mCWNIpG9mGCD8wGNIcPD7Txa" crossorigin="anonymous"></script>
+{% load static %}
+{% block index%}
+<body style="background-image: url({% static 'images/bg1.jpg' %});">
+  <img  src="{% static 'images/logo.png'%}" style="margin-left: 440px;padding-top: 170px;"> 
+  <div id='slide'>
+    <ul class="slideshow">
+        <li><img src="{% static 'images/course1.png'%}" alt="Image 1"></li>
+        <li><img src="{% static 'images/course2.png'%}" alt="Image 2"></li>
+        <li><img src="{% static 'images/course3.png'%}"alt="Image 3"></li>
+        <li><img src="{% static 'images/course4.png'%}"alt="Image 4"></li>
+        <li><img src="{% static 'images/course5.png'%}" alt="Image 5"></li>
+        <li><img src="{% static 'images/course6.png'%}" alt="Image 6"></li>
+        <li><img src="{% static 'images/course7.png'%}" alt="Image 7"></li>
+        <li><img src="{% static 'images/course8.png'%}" alt="Image 8"></li>
+        <li><img src="{% static 'images/course9.png'%}" alt="Image 9"></li>
+        <li><img src="{% static 'images/course10.png'%}" alt="Image 10"></li>
+    </ul>
+</div>
+ <section id='bor1'>
+  <div id="para4">
+    <img src="{% static 'images/picture2.png'%}" style=" margin: 50px;height: 400px;width: 500px;">
+    <div class="self">
+    <h1 id="para2">SCOPE INDIA<br>is open 365 days a year</h1><br>
+      <h1 id="para3">GET A FREE CALL BACK</h1>
+      <form method='POST'>
+        <form method='POST'>
+          {% csrf_token %}
+          {% for message in messages %}
+          <p>{{ message }}</p>
+           {% endfor %}
+               {% for query in obj %}<br>
+                  {{query.label_tag}}
+                  {{query}}<br>
+               {% endfor %}<br>
+            <button id='button01'>Send Email</button>
+        </form>
+    </div>
+  </div>  
+</section>
+<section>
+<div id="para5">
+<img src="{% static 'images/starlogo.png'%}" style= "height:121px;width:280px;margin-left: 530px;">
+<p style="text-align: center;color: blue;">Google 4.9* Rated Institute</p>
+<p id="text">SCOPE INDIA, your career partner!</p>
+<p id="text1">One of the best Training Destination for Software, Networking and Cloud Computing courses in India</p>
+<p id="text2">Software, Networking, and Cloud Professional Education Centre in Kerala from Suffix E Solutions with WORKING PROFESSIONALS oriented on-the-job TRAINING model. SCOPE INDIA provides courses for Software Programming in Python (Data Science | Artificial Intelligence | Machine Learning | Deep Learning), Java, PHP, .Net, Software Testing Manual and Automation, Cloud in AWS, Azure, Server Administration in MCSE, and RHCE, CCNA, Mobile App Development in Flutter, and, Digital Marketing. Training with 100% Trusted Job Based Internship Model. SCOPE INDIA has a Strong Placement Cell that provides jobs to 1000's of students every year. We assure you, you won't regret it after training from SCOPE INDIA!</p>
+<p id="text3">This is how SCOPE INDIA can support both newbies and experienced in the industry to upgrade their skills.</p>
+<section id="continue">
+  <div id="row">
+      <div id="row1"><a class='row01' href="{% url 'about' %}">About us</a></div>
+      <div id="row2"><a class='row01' href="{% url 'course' %}">Courses</a></div>
+      <div id="row3"><a class='row01' href="{% url 'register' %}">Register Now!</a></div>
+      <div id="row4"><a class='row01' href="{% url 'contact' %}">Contact us</a></div>
+    </div>
+  </section>
+</div>
+
+</section>
+</body>
+{% endblock %}

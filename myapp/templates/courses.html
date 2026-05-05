@@ -1,0 +1,52 @@
+{% extends 'layout.html'%}
+{% load static %}
+{% block courses%} 
+<body>
+<div id="image-container">
+    <img id="slider-image" src="{% static 'images/course1.png'%}" alt="Image 1">
+    <div class="arrow" id="left-arrow"></div>
+    <div class="arrow" id="right-arrow"></div>
+</div>
+
+<script>
+    const images = [
+        "{% static 'images/course1.png'%}",
+        "{% static 'images/course2.png'%}",
+        "{% static 'images/course3.png'%}",
+        "{% static 'images/course4.png'%}",
+        "{% static 'images/course5.png'%}",
+        "{% static 'images/course6.png'%}",
+        "{% static 'images/course7.png'%}",
+        "{% static 'images/course8.png'%}",
+        "{% static 'images/course9.png'%}",
+        "{% static 'images/course10.png'%}",
+        "{% static 'images/course11.png'%}",
+        "{% static 'images/course12.png'%}",
+        "{% static 'images/course13.png'%}",
+    ];
+
+    let currentIndex = 0;
+    const sliderImage = document.getElementById('slider-image');
+
+    function showImage(index) {
+        if (index < 0 || index >= images.length) {
+            return;
+        }
+        currentIndex = index;
+        sliderImage.src = images[currentIndex];
+    }
+
+    document.getElementById('left-arrow').addEventListener('click', function () {
+        showImage(currentIndex - 1);
+    });
+
+    document.getElementById('right-arrow').addEventListener('click', function () {
+        showImage(currentIndex + 1);
+    });
+
+    // Show the first image initially
+    showImage(currentIndex);
+</script>
+
+</body>
+{% endblock %}

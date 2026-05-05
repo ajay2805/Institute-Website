@@ -1,0 +1,22 @@
+{% extends 'layout.html'%}
+{% load static %}
+{% block login%}
+<body style="background-image: url({% static 'images/bg1.jpg' %});">
+    <div id='login'>
+       <form  method='POST'>
+        <h1>Login Page</h1>
+        {% for i in messages %}
+        {{i}}
+        {% endfor %}
+        {% csrf_token %}
+        {% for form in value %}<br>
+        {{form.label_tag}}
+        {{form}}<br>
+        {% endfor %}<br>
+        
+        <button>Login</button><br><br>
+        <a id='button02' href="{% url 'forget' %}">Forget Password?</a>
+      </form >
+    </div>
+</body>
+{% endblock %}  

@@ -1,0 +1,24 @@
+{% extends 'layout.html'%}
+{% load static %}
+{% block about%}
+<body>
+   
+    <div id="para5">
+        <img src="{% static 'images/starlogo.png'%}" style= "height:121px;width:270px;margin-left: 550px;">
+        <p style="text-align: center;color: blue;">Google 4.9* Rated Institute</p>
+        <p id="text">SCOPE INDIA, your career partner!</p>
+        <p id="text1">One of the best Training Destination for Software, Networking and Cloud Computing courses in India</p>
+        <p id="text2">Software, Networking, and Cloud Professional Education Centre in Kerala from Suffix E Solutions with WORKING PROFESSIONALS oriented on-the-job TRAINING model. SCOPE INDIA provides courses for Software Programming in Python (Data Science | Artificial Intelligence | Machine Learning | Deep Learning), Java, PHP, .Net, Software Testing Manual and Automation, Cloud in AWS, Azure, Server Administration in MCSE, and RHCE, CCNA, Mobile App Development in Flutter, and, Digital Marketing. Training with 100% Trusted Job Based Internship Model. SCOPE INDIA has a Strong Placement Cell that provides jobs to 1000's of students every year. We assure you, you won't regret it after training from SCOPE INDIA!</p>
+        <p id="text3">This is how SCOPE INDIA can support both newbies and experienced in the industry to upgrade their skills.</p>
+        <section id="continue">
+            <div id="row">
+                <div id="row1" ><a class='row01' href="{% url 'about' %}">About us</a></div>
+                <div id="row2"><a class='row01' href="{% url 'course' %}">Courses</a></div>
+                <div id="row3" ><a class='row01' href="{% url 'register' %}">Register Now!</a></div>
+                <div id="row4" ><a class='row01' href="{% url 'contact' %}">Contact us</a></div>
+              </div>
+            </section>
+    </div>
+       
+</body>
+{% endblock %}  

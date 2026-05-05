@@ -1,0 +1,242 @@
+#text{
+    text-align: center;
+    color: rgb(5, 5,119);
+    font-family:fantasy;
+    font-size: 50px;
+}
+#text1{
+    text-align: center;
+    color: rgb(5, 5, 119);
+    font-size: 40px;
+    font-family: fantasy;
+}
+#text2{
+    margin: 80px;
+    line-height: normal;
+    text-align: justify;
+    color: rgb(6, 6, 66);
+    font-size: large;
+}
+#text3{
+    margin: 80px;
+    color: rgb(6, 6, 66);
+    font-size: large;
+}
+#form{
+    border: 1px;
+    width: 100%;
+    height: 1310px;
+    background-color: white;
+    display: flex;
+    justify-content: center;
+}
+#training{
+    background-size: 100px;
+    background-repeat: no-repeat;
+    display: flex;
+    align-items: center;
+    border: 1px;
+    height: 300px;
+    width: 200px;
+    background-color:white;
+}
+#placement{
+    background-size: 100px;
+    background-repeat: no-repeat;
+    display: flex;
+    align-items: center;
+    border: 1px;
+    height: 100px;
+    width: 200px;
+    border: 1px;
+    height: 300px;
+    width: 200px;
+    background-color:white;
+
+}
+#grooming{
+    background-size: 100px;
+    background-repeat: no-repeat;
+    display: flex;
+    align-items: center;
+    border: 1px;
+    height: 100px;
+    width: 200px;
+    border: 1px;
+    height: 300px;
+    width: 200px;
+    background-color:white;
+}
+#internship{
+    background-size: 100px;
+    background-repeat: no-repeat;
+    display: flex;
+    align-items: center;
+    border: 1px;
+    height: 100px;
+    width: 200px;
+    border: 1px;
+    height: 300px;
+    width: 200px;
+    background-color:white;
+    
+}
+#para8{
+    border: 1px;
+    height: 600px;
+    width: 100%;
+    background-size: cover;
+}
+#placement{ 
+    border: 2px solid red;
+    height: 500px;
+    width: 200px;
+}
+#place{
+    color: blueviolet;
+}
+#place1{
+    color: aqua;
+}
+#place2{
+    color: green ;
+}
+#register{
+   background-size: cover;
+}
+.dot1{
+    text-align: center;
+}
+.dot2{
+    margin-left: 200px;
+}
+#dot{                                                                           
+    border: 2px;
+    border-radius: 20%;
+    color: beige;
+    height: 650px;
+    width: 500px;
+    margin:auto;
+    padding: 20px; 
+    margin-top: 20px; 
+    margin-bottom: 50px;
+    background-color: rgba(3, 3, 48, 0.616);
+    
+}
+#login{
+    border: 1px;
+    border-radius: 10%;
+    padding: 10px;  
+    height: 250px;
+    width: 400px;
+    background-color: rgba(3, 3, 48, 0.616);
+    color: beige;
+    margin-left: 470px;
+    margin-top: 150px;
+    text-align: center;
+    margin-bottom: 200px;
+}
+
+
+#button02{
+    color: aliceblue;
+}
+#para5{
+    
+    border:1px solid white;
+    width: 100%;
+    height: 1100px;
+    background-color: white;
+    }
+#continue{
+    border: 1px;
+    width: 100%;
+    height: 350px;
+    background-color: white;
+}
+#row{ 
+    display: flex;
+    flex-direction: column;
+    margin-left: 200px;
+    margin-right: 200px;
+    text-align: center;
+    row-gap: 30px;
+    color: white;
+    font-family: fantasy;
+    font-size: large;
+   
+}
+#row1{
+    border: 1px  ;
+    background-color: rgb(0, 0, 117);
+    height:50px;
+    width: 900px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+#row2{
+    border: 1px  ;
+    height:50px;
+    width: 900px;
+    background-color: rgb(138, 0, 0);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+#row3{
+    border: 1px  ;
+    height: 50px;
+    width: 900px;
+    background-color: rgb(151, 98, 0);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+   
+}
+#row4{
+    border: 1px  ;
+    height:50px;
+    width: 900px;
+    background-color: rgb(56, 5, 104);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    
+}
+.row01{
+    text-decoration: none;
+    color:white;
+}
+#session1{
+    color: azure;
+    margin-left: 590px;
+}
+#quick{
+    border: 1px;
+    height: 300px;
+    width: 400px;
+    background-color:rgba(19, 19, 143, 0.966);;
+    margin-left:450px;
+    margin-top: 100px;
+    margin-bottom: 200px;
+    font-size: large;
+    color: aliceblue;
+}
+#quick1{
+ margin-left: 150px;
+
+}
+#quick2{
+    margin-left: 30px;
+}
+#quick3{
+    margin-left: 30px;
+}
+#quick4{
+    margin-left: 30px; 
+}
+.quick0{
+    text-decoration: none;
+    color: aliceblue;
+}

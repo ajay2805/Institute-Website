@@ -1,0 +1,19 @@
+{% extends 'layout.html'%}
+{% load static %}
+{% block update%}
+<body id='register' style="background-image: url({% static 'images/bg1.jpg' %});height:800px">
+    <section >
+        <form id='dot'  method="POST" enctype="multipart/form-data">
+           
+            <h1>Update Your Details</h1>
+            {% csrf_token %}
+             {% for field in form  %}<br>
+                {{field.label_tag}}
+                {{field}}<br>
+             {% endfor %}<br>
+             <button>Submit</button>
+        </form>
+
+    </section>
+</body>
+{% endblock %}  

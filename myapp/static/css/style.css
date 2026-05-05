@@ -1,0 +1,143 @@
+body{
+    margin: 0%;
+    padding: 0%;
+    font-family: 'Times New Roman', Times, serif;
+
+}   
+header{
+    border: 1px;
+    height: 50px;
+    width: 100%;
+    position: sticky;
+    background-color: rgb(10,31,111);
+    display: flex;
+    align-items: center;
+    color: white;
+}
+
+header ul {
+   list-style:none;
+   
+}
+header ul li{
+    display: inline;
+    box-sizing: border-box;
+    padding: 4px;
+    }
+    header ul li a{
+
+        text-decoration: none;
+        color: white;
+        
+    }
+    a:hover{
+        color: red;
+    }
+header #para1 {
+    margin-left: 350px;
+}
+#but{
+    font-family: 'Times New Roman', Times, serif;
+    color: white;
+    background-color: black;
+}
+#bor1{
+    border: 1px solid rgba(1, 1, 56, 0.548);
+    margin-top: 0px;
+    height: 550px;
+    width: 100%;
+    background-color: rgba(1, 1, 48, 0.671);
+
+}
+
+#para4{
+    background-color:rgb(216, 212, 212);
+    border: 5px ;
+    margin-top: 10px;
+     margin-left: 100px;
+     margin-right: 100px
+ }
+ .self{
+    float: right;
+    margin: 50px;
+ }
+ #para2{
+    color: blue;
+    font-size: 30px;
+    text-align: center;
+    margin-top: 0px;
+
+ }
+ #para3{
+    font-family: fantasy;
+    color: green;
+    font-size: 20px;
+    text-align: center;
+    margin-top: 0px;
+    
+
+ }
+ form a button{
+    background-color: green;
+    color: white;
+    width: 285px;
+    height: 30px;
+ }
+
+
+label{
+    width: 150px;
+    text-align:end;
+    display: inline-block; 
+}
+#button01{
+   margin-left: 150px;
+}
+#forget{
+  border: 1px;
+  border-radius: 10%;
+  padding: 10px;
+  height: 200px;
+  width: 400px;
+  background-color: rgba(3, 3, 48, 0.541);
+  color: beige;
+  margin-left: 400px;
+  margin-top: 150px;
+  text-align: center;
+  margin-bottom: 200px;
+}
+#newpassword{
+    border: 1px;
+    border-radius: 10%;
+    padding: 10px;
+    height: 250px;
+    width: 400px;
+    background-color: rgba(3, 3, 48, 0.527);
+    color: beige;
+    margin-left: 400px;
+    margin-top: 150px;
+    text-align: center;
+    margin-bottom: 150px;
+}
+
+#studentlist{
+    margin-top: 50px;
+    font-size: 20px;
+    margin-bottom: 200px;
+}
+#student{
+    text-align: center;
+    font-size: 40px;
+}
+.but11{
+    text-decoration: none;
+    color: black;
+}
+#dot4{
+    text-align: center;
+}
+#con{
+   text-align: center;
+   font-weight: bold
+}
+    

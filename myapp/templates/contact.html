@@ -1,0 +1,33 @@
+{% extends 'layout.html'%}
+{% load static %}
+{% block contact%}
+<body>
+  <div id="para4">
+    <img src="{% static 'images/picture2.png'%}" style=" margin: 50px;height: 400px;width: 500px;">
+    <div class="self">
+    <h1 id="para2">SCOPE INDIA<br>is open 365 days a year</h1><br>
+      <h1 id="para3">GET A FREE CALL BACK</h1>
+      <form method='POST'>
+        {% csrf_token %}
+        <div id='con'>
+        {% for message in messages %}
+        <b>{{ message }}</b>
+         {% endfor %}
+        </div>
+             {% for query in obj %}<br>
+                {{query.label_tag}}
+                {{query}}<br>
+             {% endfor %}<br>
+          <button id='button01'>Send Email</button>
+      </form>
+    </div>
+  </div> 
+  <div id='quick'><br>
+    <b id='quick1'>Quick Links</b><br><br>
+    <div id='quick2'><img src="{% static 'images/lo1.png' %}"height='20px' width='20px'  /><a class='quick0'  href="https://www.google.com/maps?q=latitude,longitude"  target="_blank">  TC 25/1403/3, Athens Plaza, SS Kovil Road, Thampanoor, Trivandrum, Kerala 695001</a></div><br>
+    <div id='quick3'><img src="{% static 'images/call.png' %}"height='20px' width='20px'  /><a class='quick0'  href="tel:9745936073"> 9745936073</a></div><br>
+    <div id='quick4'><img src="{% static 'images/email1.png' %}"height='20px' width='20px'  /><a class='quick0' href="mailto:info@scopeindia.org"> info@scopeindia.org</a></div>
+  </div>
+
+</body>
+{% endblock %}
